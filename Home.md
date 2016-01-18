@@ -14,13 +14,13 @@ Areas of Interest:
 
 1. Venues
 
+1. Attendees and Marketing
+
 1. Speakers
 
 1. Sponsorship
 
 1. Food
-
-1. Attendees and Marketing
 
 1. Swag
 
