@@ -2,23 +2,25 @@
 
 Areas of Interest:
 
-* Choosing a Theme/Topic
+1. Choosing a Theme/Topic
 
-* The Conference Organizing Group
+1. The Conference Organizing Group
 
-* Choosing a Date
+1. Choosing a Date
 
-* Format Options
+1. Format Options
 
-* Venues
+1. Venues
 
-* Sponsorship
+1. Speakers
 
-* Food
+1. Sponsorship
 
-* Attendees and Marketing
+1. Food
 
-* Swag
+1. Attendees and Marketing
 
-* Monies, Forming a Business, and Taxes
+1. Swag
+
+1. Monies, Forming a Business, and Taxes
 
