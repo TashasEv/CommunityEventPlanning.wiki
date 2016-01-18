@@ -1,3 +1,4 @@
+#Areas of Interest
 1. [Choosing a Theme/Topic][Choosing a Theme/Topic]
 
 2. [The Conference Organizing Group][The Conference Organizing Group]
