@@ -1,4 +1,5 @@
 #Areas of Interest
+[Home][Home]
 1. [Choosing a Theme/Topic][Choosing a Theme/Topic]
 
 2. [The Conference Organizing Group][The Conference Organizing Group]
@@ -21,6 +22,7 @@
 
 11. [Swag][Swag]
 
+[Home]: https://github.com/TashasEv/CommunityEventPlanning/wiki
 [Choosing a Theme/Topic]: https://github.com/TashasEv/CommunityEventPlanning/wiki/1.0-Choosing-a-Theme-Topic
 [The Conference Organizing Group]: https://github.com/TashasEv/CommunityEventPlanning/wiki/2.0-The-Conference-Organizing-Group
 [Monies, Forming a Business, and Taxes]: https://github.com/TashasEv/CommunityEventPlanning/wiki/3.-Monies,-Forming-a-Business,-and-Taxes
