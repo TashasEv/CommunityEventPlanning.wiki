@@ -20,15 +20,15 @@
 
 11. [Swag][Swag]
 
-[Choosing a Theme/Topic]: 
-[The Conference Organizing Group]:
-[Monies, Forming a Business, and Taxes]:
-[Choosing a Date]:
-[Format Options]:
-[Venues]:
-[Attendees and Marketing]:
-[Speakers]:
-[Sponsorship]:
-[Food]:
-[Swag]:
+[Choosing a Theme/Topic]: https://github.com/TashasEv/CommunityEventPlanning/wiki/1.0-Choosing-a-Theme-Topic
+[The Conference Organizing Group]: https://github.com/TashasEv/CommunityEventPlanning/wiki/2.0-The-Conference-Organizing-Group
+[Monies, Forming a Business, and Taxes]: https://github.com/TashasEv/CommunityEventPlanning/wiki/3.-Monies,-Forming-a-Business,-and-Taxes
+[Choosing a Date]: https://github.com/TashasEv/CommunityEventPlanning/wiki/4.-Choosing-a-Date
+[Format Options]: https://github.com/TashasEv/CommunityEventPlanning/wiki/5.-Format-Options
+[Venues]: https://github.com/TashasEv/CommunityEventPlanning/wiki/6.-Venues
+[Attendees and Marketing]: https://github.com/TashasEv/CommunityEventPlanning/wiki/7.-Attendees-and-Marketing
+[Speakers]: https://github.com/TashasEv/CommunityEventPlanning/wiki/8.-Speakers
+[Sponsorship]: https://github.com/TashasEv/CommunityEventPlanning/wiki/9.-Sponsorship
+[Food]: https://github.com/TashasEv/CommunityEventPlanning/wiki/10.0-Food
+[Swag]: https://github.com/TashasEv/CommunityEventPlanning/wiki/11.0-Swag
 
