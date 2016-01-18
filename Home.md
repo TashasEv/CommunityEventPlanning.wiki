@@ -6,6 +6,8 @@ Areas of Interest:
 
 1. The Conference Organizing Group
 
+1. Monies, Forming a Business, and Taxes
+
 1. Choosing a Date
 
 1. Format Options
@@ -22,5 +24,5 @@ Areas of Interest:
 
 1. Swag
 
-1. Monies, Forming a Business, and Taxes
+
 
