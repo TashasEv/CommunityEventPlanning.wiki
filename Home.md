@@ -12,9 +12,9 @@ The areas of interest below are listed somewhat in order of concern. Some of the
 
 1. Choosing a Date
 
-1. Format Options
-
 1. Venues
+
+1. Format Options
 
 1. Attendees and Marketing
 
